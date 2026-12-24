@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "freshenmac" do
-  version "2.2.1"
-  sha256 "8f5b29b452acd7f008a29938f0bc852b93ae34cfc93e5b18229f9c7eaef41fd4"
+  version "2.3.0"
+  sha256 "93c441d6753cc785bf384e64f4e3d113ff5ab9e7d3a1559fc5a054547d8ce409"
 
   url "https://github.com/Panther37/FreshenMac/archive/refs/tags/v#{version}.tar.gz"
   name "FreshenMac"
